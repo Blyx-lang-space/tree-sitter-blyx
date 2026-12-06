@@ -1,0 +1,31 @@
+{
+  "grammars": [
+    {
+      "name": "blyx",
+      "camelcase": "Blyx",
+      "scope": "source.blyx",
+      "path": ".",
+      "file-types": [
+        "blyx"
+      ],
+      "highlights": "queries/highlights.scm",
+      "tags": "queries/tags.scm"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Tree-sitter parser for the Blyx programming language",
+    "authors": [
+      {
+        "name": "Blyx contributors"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/Blyx-lang-space/tree-sitter-blyx"
+    }
+  },
+  "bindings": {
+    "c": true
+  }
+}

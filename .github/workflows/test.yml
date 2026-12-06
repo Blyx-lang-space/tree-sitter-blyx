@@ -1,0 +1,16 @@
+name: Check Blyx grammar
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  grammar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --ignore-scripts
+      - run: npm run test:highlighters
+      - run: cargo install tree-sitter-cli --version 0.27.2 --locked
+      - run: tree-sitter generate && git diff --exit-code -- src && tree-sitter test

@@ -1,0 +1,74 @@
+==================
+Functions and two levels of block comment
+==================
+
+/* a /* inner */ b */ pub fn add(x: i64) -> i64 { x + 1 }
+
+---
+
+(source_file
+  (block_comment)
+  (function_item
+    (identifier)
+    (parameters
+      (parameter
+        (identifier)
+        (type
+          (identifier))))
+    (type
+      (identifier))
+    (block
+      (binary
+        (identifier)
+        (number)))))
+
+==================
+Vector, branch, and range
+==================
+
+fn main() {
+  let values = [0.5, 0.5];
+  for i in 0..=1 {
+    if i == 0 { println!(at(values, i)); } else { println!(true); }
+  }
+}
+
+---
+
+(source_file
+  (function_item
+    (identifier)
+    (parameters)
+    (block
+      (let_statement
+        (identifier)
+        (array
+          (number)
+          (number)))
+      (expression_statement
+        (for_expression
+          (identifier)
+          (number)
+          (number)
+          (block
+            (expression_statement
+              (if_expression
+                (binary
+                  (identifier)
+                  (number))
+                (block
+                  (expression_statement
+                    (macro
+                      (identifier)
+                      (arguments
+                        (call
+                          (identifier)
+                          (arguments
+                            (identifier)
+                            (identifier)))))))
+                (block
+                  (expression_statement
+                    (macro
+                      (identifier)
+                      (arguments
+                        (boolean)))))))))))))
