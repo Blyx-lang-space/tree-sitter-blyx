@@ -1,0 +1,12 @@
+[[language]]
+name = "blyx"
+scope = "source.blyx"
+file-types = ["blyx"]
+roots = ["Blyx.toml"]
+comment-token = "//"
+block-comment-tokens = { start = "/*", end = "*/" }
+indent = { tab-width = 4, unit = "    " }
+
+[[grammar]]
+name = "blyx"
+source = { git = "https://github.com/Blyx-lang-space/tree-sitter-blyx", rev = "e811d4f9803c9e86e55ec75b7a7424b24a6877b8" }

@@ -1,0 +1,11 @@
+id = "blyx"
+name = "Blyx"
+version = "0.1.0"
+schema_version = 1
+authors = ["Blyx contributors"]
+description = "Syntax highlighting for Blyx."
+repository = "https://github.com/Blyx-lang-space/tree-sitter-blyx"
+
+[grammars.blyx]
+repository = "https://github.com/Blyx-lang-space/tree-sitter-blyx"
+rev = "e811d4f9803c9e86e55ec75b7a7424b24a6877b8"

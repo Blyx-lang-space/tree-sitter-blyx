@@ -1,0 +1,5 @@
+name = "Blyx"
+grammar = "blyx"
+path_suffixes = ["blyx"]
+line_comments = ["// "]
+block_comment = ["/* ", " */"]
